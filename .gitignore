@@ -1,0 +1,9 @@
+# Python
+backend/venv/
+backend/__pycache__/
+backend/*.pyc
+backend/.env          # CRITICAL — never upload your API key
+
+# React
+frontend/node_modules/
+frontend/dist/
